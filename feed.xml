@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Türkçe İncil Okuma Rehberleri</title>
+  <link href="https://kadikoy-kilise.github.io/" rel="alternate" type="text/html"/>
+  <link href="https://kadikoy-kilise.github.io/feed.xml" rel="self" type="application/atom+xml"/>
+  <id>https://kadikoy-kilise.github.io/</id>
+  <updated>2026-12-08T18:00:00Z</updated>
+  <author><name>Kadıköy Kilise</name></author>
+  <entry>
+    <title>İncil Okumaya Nereden Başlanır? Temel Rehber ve Kaynaklar</title>
+    <link href="https://kadikoy-kilise.github.io/baslangic-rehberi.html" rel="alternate" type="text/html"/>
+    <id>https://kadikoy-kilise.github.io/baslangic-rehberi.html</id>
+    <updated>2026-12-08T18:00:00Z</updated>
+    <summary>İlk kez İncil okuyacaklar için dört müjde sıralaması, sade Türkçe kaynaklar ve reklamsız okuma rehberi.</summary>
+  </entry>
+  <entry>
+    <title>Yeni Antlaşma Metinlerini Anlamak: Bölümler ve Okuma Notları</title>
+    <link href="https://kadikoy-kilise.github.io/yeni-antlasma-okuma.html" rel="alternate" type="text/html"/>
+    <id>https://kadikoy-kilise.github.io/yeni-antlasma-okuma.html</id>
+    <updated>2026-12-08T18:00:00Z</updated>
+    <summary>Matta, Markos, Yuhanna, Elçilerin İşleri ve mektuplar üzerine sade bölüm incelemeleri ve topluluk yazıları.</summary>
+  </entry>
+  <entry>
+    <title>Günlük Türkçe İncil Çevirileri ve Metin Karşılaştırmaları</title>
+    <link href="https://kadikoy-kilise.github.io/ceviri-ve-notlar.html" rel="alternate" type="text/html"/>
+    <id>https://kadikoy-kilise.github.io/ceviri-ve-notlar.html</id>
+    <updated>2026-12-08T18:00:00Z</updated>
+    <summary>Güncel Türkçe çeviri yaklaşımı, Grekçe kavram kökenleri, PDF indirme ve kelime arama ipuçları.</summary>
+  </entry>
+  <entry>
+    <title>Açık Topluluklarda İncil Okuma Paylaşımları ve Seçki</title>
+    <link href="https://kadikoy-kilise.github.io/topluluk-ve-okuma-secgisi.html" rel="alternate" type="text/html"/>
+    <id>https://kadikoy-kilise.github.io/topluluk-ve-okuma-secgisi.html</id>
+    <updated>2026-12-08T18:00:00Z</updated>
+    <summary>Sabah ve akşam okuma rutinleri, telefondan kolay erişim ve açık sosyal ağlardaki İncil paylaşımları.</summary>
+  </entry>
+</feed>

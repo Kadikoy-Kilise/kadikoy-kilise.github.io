@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kadikoy-kilise.github.io/sitemap.xml

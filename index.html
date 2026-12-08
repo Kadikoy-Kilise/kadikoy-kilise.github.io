@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index, follow">
+<title>Türkçe İncil Okuma Rehberleri ve Açık Kaynak Arşivi</title>
+<meta name="description" content="Yeni başlayanlardan düzenli okurlara kadar herkes için sade Türkçe İncil okuma rehberleri, bölüm notları ve doğrulanmış açık kaynak seçkisi.">
+<link rel="canonical" href="https://kadikoy-kilise.github.io/">
+<link rel="alternate" type="application/atom+xml" title="Türkçe İncil Kaynakları Akışı" href="https://kadikoy-kilise.github.io/feed.xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Türkçe İncil Okuma Rehberleri ve Açık Kaynak Arşivi">
+<meta property="og:description" content="Yeni başlayanlardan düzenli okurlara kadar herkes için sade Türkçe İncil okuma rehberleri, bölüm notları ve doğrulanmış açık kaynak seçkisi.">
+<meta property="og:url" content="https://kadikoy-kilise.github.io/">
+<meta property="og:image" content="https://kadikoy-kilise.github.io/images/incil_01_clean.jpg">
+<style>:root {
+  --bg: #FAF8F4;
+  --surface: #FFFFFF;
+  --ink: #1F2421;
+  --muted: #525B56;
+  --border: #E3DED4;
+  --accent: #1D4E4F;
+  --accent-soft: #E9F1F0;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Georgia, serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.7;
+}
+header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 1.1rem 1.25rem;
+}
+.wrap {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 0 1.1rem;
+}
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem 1.25rem;
+  align-items: center;
+  justify-content: space-between;
+}
+.brand {
+  font-weight: 700;
+  color: var(--accent);
+  text-decoration: none;
+  font-size: 1.05rem;
+}
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.1rem;
+  font-size: 0.94rem;
+}
+.nav-links a {
+  color: var(--ink);
+  text-decoration: none;
+}
+.nav-links a:hover, a:hover { text-decoration: underline; }
+main { padding: 2.1rem 0 3rem; }
+h1 {
+  font-size: clamp(1.65rem, 3vw, 2.25rem);
+  line-height: 1.25;
+  margin: 0 0 0.85rem;
+}
+h2 {
+  font-size: 1.32rem;
+  margin: 2rem 0 0.85rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--border);
+}
+p.lead {
+  font-size: 1.08rem;
+  color: var(--muted);
+  margin-top: 0;
+}
+figure.hero {
+  margin: 1.35rem 0 1.6rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+}
+figure.hero img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 430px;
+  object-fit: cover;
+}
+figure.hero figcaption {
+  padding: 0.65rem 1rem;
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.15rem;
+  margin-top: 1.25rem;
+}
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.card img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  display: block;
+}
+.card-body {
+  padding: 1rem 1.1rem 1.2rem;
+}
+.card-body h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.08rem;
+  line-height: 1.35;
+}
+.card-body h3 a { color: var(--accent); text-decoration: none; }
+.card-body p { margin: 0; font-size: 0.94rem; color: var(--muted); }
+.callout {
+  background: var(--accent-soft);
+  border-left: 4px solid var(--accent);
+  padding: 1rem 1.15rem;
+  border-radius: 6px;
+  margin: 1.5rem 0;
+}
+.callout a { color: var(--accent); font-weight: 700; }
+ul.resource-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.85rem;
+}
+ul.resource-list li {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.85rem 1rem;
+}
+ul.resource-list li a.res-title {
+  font-weight: 600;
+  color: var(--accent);
+  text-decoration: none;
+  font-size: 1.02rem;
+}
+.meta {
+  display: inline-block;
+  margin-left: 0.45rem;
+  font-size: 0.8rem;
+  color: var(--muted);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 0.08rem 0.4rem;
+}
+.res-note {
+  margin: 0.35rem 0 0;
+  font-size: 0.93rem;
+  color: var(--muted);
+}
+footer {
+  border-top: 1px solid var(--border);
+  padding: 1.4rem 0 2.2rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+footer a { color: var(--accent); }</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Türkçe İncil Okuma Rehberleri ve Açık Kaynak Arşivi", "description": "Yeni başlayanlardan düzenli okurlara kadar herkes için sade Türkçe İncil okuma rehberleri, bölüm notları ve doğrulanmış açık kaynak seçkisi.", "inLanguage": "tr", "url": "https://kadikoy-kilise.github.io/"}</script>
+</head>
+<body>
+<header><div class="wrap"><nav><a class="brand" href="./">Türkçe İncil Kaynakları</a><div class="nav-links"><a href="./baslangic-rehberi.html">Başlangıç Rehberi</a><a href="./yeni-antlasma-okuma.html">Yeni Antlaşma</a><a href="./ceviri-ve-notlar.html">Çeviri ve Notlar</a><a href="./topluluk-ve-okuma-secgisi.html">Topluluk Seçkisi</a><a href="https://www.kadikoykilise.com/incil">İncil Oku</a></div></nav></div></header>
+<main class="wrap">
+  <h1>Türkçe İncil Okuma Rehberleri ve Açık Kaynak Arşivi</h1>
+  <p class="lead">Yeni başlayanlardan düzenli okurlara kadar herkes için sade Türkçe İncil okuma rehberleri, bölüm notları ve doğrulanmış açık kaynak seçkisi.</p>
+  <p>Bu arşiv, Türkçe İncil okumaya nereden başlayacağını araştıran okurlara düzenli, sade ve reklamsız bir kaynak haritası sunmak için hazırlandı.</p>
+  <p>Aşağıdaki dört rehberde hem temel okuma önerilerini hem de açık ağlarda yayınlanmış güncel bölüm incelemelerini konu başlıklarına göre bulabilirsiniz.</p>
+  <div class="callout">Yirmi yedi kitabın tamamına üyeliksiz, reklamsız ve indirilebilir PDF seçenekleriyle ulaşmak için <a href="https://www.kadikoykilise.com/incil">Türkçe İncil oku</a> sayfasını doğrudan açabilirsiniz.</div>
+  <h2>Konulara Göre Okuma Rehberleri</h2>
+  <div class="grid"><article class="card"><a href="./baslangic-rehberi.html"><img src="./incil_01_clean.jpg" alt="Ahşap masa üzerinde açık Türkçe İncil sayfası ve not defteri" loading="lazy"></a><div class="card-body"><h3><a href="./baslangic-rehberi.html">İncil Okumaya Nereden Başlanır? Temel Rehber ve Kaynaklar</a></h3><p>İlk kez İncil okuyacaklar için dört müjde sıralaması, sade Türkçe kaynaklar ve reklamsız okuma rehberi. (16 açık kaynak)</p></div></article><article class="card"><a href="./yeni-antlasma-okuma.html"><img src="./incil_02_clean.jpg" alt="Gün ışığı alan çalışma masasında açık İncil ve kahve fincanı" loading="lazy"></a><div class="card-body"><h3><a href="./yeni-antlasma-okuma.html">Yeni Antlaşma Metinlerini Anlamak: Bölümler ve Okuma Notları</a></h3><p>Matta, Markos, Yuhanna, Elçilerin İşleri ve mektuplar üzerine sade bölüm incelemeleri ve topluluk yazıları. (16 açık kaynak)</p></div></article><article class="card"><a href="./ceviri-ve-notlar.html"><img src="./incil_03_clean.jpg" alt="Sıcak lamba ışığında İncil sayfaları ve not alma kalemi" loading="lazy"></a><div class="card-body"><h3><a href="./ceviri-ve-notlar.html">Günlük Türkçe İncil Çevirileri ve Metin Karşılaştırmaları</a></h3><p>Güncel Türkçe çeviri yaklaşımı, Grekçe kavram kökenleri, PDF indirme ve kelime arama ipuçları. (16 açık kaynak)</p></div></article><article class="card"><a href="./topluluk-ve-okuma-secgisi.html"><img src="./incil_04_clean.jpg" alt="Kitaplık önünde açık Kutsal Kitap ve sakin okuma köşesi" loading="lazy"></a><div class="card-body"><h3><a href="./topluluk-ve-okuma-secgisi.html">Açık Topluluklarda İncil Okuma Paylaşımları ve Seçki</a></h3><p>Sabah ve akşam okuma rutinleri, telefondan kolay erişim ve açık sosyal ağlardaki İncil paylaşımları. (15 açık kaynak)</p></div></article></div>
+</main>
+<footer><div class="wrap">
+  Blog arşivi: <a href="https://incil-oku.blogspot.com/">https://incil-oku.blogspot.com/</a> |
+  Ana kaynak: <a href="https://www.kadikoykilise.com/incil">https://www.kadikoykilise.com/incil</a> |
+  <a href="./sitemap.xml">Sitemap XML</a> |
+  <a href="./robots.txt">robots.txt</a> |
+  <a href="./feed.xml">Atom Akışı</a>
+</div></footer>
+</body>
+</html>

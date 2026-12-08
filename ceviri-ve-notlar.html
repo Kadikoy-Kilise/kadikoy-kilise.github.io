@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index, follow">
+<title>Günlük Türkçe İncil Çevirileri ve Metin Karşılaştırmaları</title>
+<meta name="description" content="Güncel Türkçe çeviri yaklaşımı, Grekçe kavram kökenleri, PDF indirme ve kelime arama ipuçları.">
+<link rel="canonical" href="https://kadikoy-kilise.github.io/ceviri-ve-notlar.html">
+<link rel="alternate" type="application/atom+xml" title="Türkçe İncil Kaynakları Akışı" href="https://kadikoy-kilise.github.io/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Günlük Türkçe İncil Çevirileri ve Metin Karşılaştırmaları">
+<meta property="og:description" content="Güncel Türkçe çeviri yaklaşımı, Grekçe kavram kökenleri, PDF indirme ve kelime arama ipuçları.">
+<meta property="og:url" content="https://kadikoy-kilise.github.io/ceviri-ve-notlar.html">
+<meta property="og:image" content="https://kadikoy-kilise.github.io/incil_03_clean.jpg">
+<style>:root {
+  --bg: #FAF8F4;
+  --surface: #FFFFFF;
+  --ink: #1F2421;
+  --muted: #525B56;
+  --border: #E3DED4;
+  --accent: #1D4E4F;
+  --accent-soft: #E9F1F0;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Georgia, serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.7;
+}
+header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 1.1rem 1.25rem;
+}
+.wrap {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 0 1.1rem;
+}
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem 1.25rem;
+  align-items: center;
+  justify-content: space-between;
+}
+.brand {
+  font-weight: 700;
+  color: var(--accent);
+  text-decoration: none;
+  font-size: 1.05rem;
+}
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.1rem;
+  font-size: 0.94rem;
+}
+.nav-links a {
+  color: var(--ink);
+  text-decoration: none;
+}
+.nav-links a:hover, a:hover { text-decoration: underline; }
+main { padding: 2.1rem 0 3rem; }
+h1 {
+  font-size: clamp(1.65rem, 3vw, 2.25rem);
+  line-height: 1.25;
+  margin: 0 0 0.85rem;
+}
+h2 {
+  font-size: 1.32rem;
+  margin: 2rem 0 0.85rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--border);
+}
+p.lead {
+  font-size: 1.08rem;
+  color: var(--muted);
+  margin-top: 0;
+}
+figure.hero {
+  margin: 1.35rem 0 1.6rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+}
+figure.hero img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 430px;
+  object-fit: cover;
+}
+figure.hero figcaption {
+  padding: 0.65rem 1rem;
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.15rem;
+  margin-top: 1.25rem;
+}
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.card img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  display: block;
+}
+.card-body {
+  padding: 1rem 1.1rem 1.2rem;
+}
+.card-body h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.08rem;
+  line-height: 1.35;
+}
+.card-body h3 a { color: var(--accent); text-decoration: none; }
+.card-body p { margin: 0; font-size: 0.94rem; color: var(--muted); }
+.callout {
+  background: var(--accent-soft);
+  border-left: 4px solid var(--accent);
+  padding: 1rem 1.15rem;
+  border-radius: 6px;
+  margin: 1.5rem 0;
+}
+.callout a { color: var(--accent); font-weight: 700; }
+ul.resource-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.85rem;
+}
+ul.resource-list li {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.85rem 1rem;
+}
+ul.resource-list li a.res-title {
+  font-weight: 600;
+  color: var(--accent);
+  text-decoration: none;
+  font-size: 1.02rem;
+}
+.meta {
+  display: inline-block;
+  margin-left: 0.45rem;
+  font-size: 0.8rem;
+  color: var(--muted);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 0.08rem 0.4rem;
+}
+.res-note {
+  margin: 0.35rem 0 0;
+  font-size: 0.93rem;
+  color: var(--muted);
+}
+footer {
+  border-top: 1px solid var(--border);
+  padding: 1.4rem 0 2.2rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+footer a { color: var(--accent); }</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Günlük Türkçe İncil Çevirileri ve Metin Karşılaştırmaları", "description": "Güncel Türkçe çeviri yaklaşımı, Grekçe kavram kökenleri, PDF indirme ve kelime arama ipuçları.", "inLanguage": "tr", "image": "https://kadikoy-kilise.github.io/incil_03_clean.jpg", "datePublished": "2026-12-08", "dateModified": "2026-12-08", "author": {"@type": "Organization", "name": "Kadıköy Kilise"}, "mainEntityOfPage": "https://kadikoy-kilise.github.io/ceviri-ve-notlar.html"}</script>
+</head>
+<body>
+<header><div class="wrap"><nav><a class="brand" href="./">Türkçe İncil Kaynakları</a><div class="nav-links"><a href="./baslangic-rehberi.html">Başlangıç Rehberi</a><a href="./yeni-antlasma-okuma.html">Yeni Antlaşma</a><a href="./ceviri-ve-notlar.html">Çeviri ve Notlar</a><a href="./topluluk-ve-okuma-secgisi.html">Topluluk Seçkisi</a><a href="https://www.kadikoykilise.com/incil">İncil Oku</a></div></nav></div></header>
+<main class="wrap">
+  <article>
+    <h1>Günlük Türkçe İncil Çevirileri ve Metin Karşılaştırmaları</h1>
+    <p class="lead">Güncel Türkçe çeviri yaklaşımı, Grekçe kavram kökenleri, PDF indirme ve kelime arama ipuçları.</p>
+    <figure class="hero">
+      <img src="./incil_03_clean.jpg" alt="Sıcak lamba ışığında İncil sayfaları ve not alma kalemi" loading="eager">
+      <figcaption>Sıcak lamba ışığında İncil sayfaları ve not alma kalemi</figcaption>
+    </figure>
+    <p>Eski ve ağır bir dil, metnin özünü anlamayı zorlaştırabilir. Günlük konuşma diline yakın, tutarlı bir Türkçe çeviri ise ayetlerdeki vurguyu doğrudan hissettirir.</p><p>Burada Grekçe temel kavramların kökenini anlatan kısa notları, reklamsız kelime arama özelliklerini ve çevrimdışı PDF okuma imkanlarını inceleyen yazıları derledik.</p>
+    <div class="callout">Güncel çeviriyle tüm metinlere tarayıcıdan ya da indirilebilir PDF üzerinden erişmek için <a href="https://www.kadikoykilise.com/incil">Kadıköy Kilise İncil sayfası</a> her zaman açıktır.</div>
+    <h2>Çeviri Dili ve Kavramlar</h2>
+    <ul class="resource-list"><li><a class="res-title" href="https://mobilizon.boc47.org/p/Kelime-arama-kutusuyla-Tuerkce-kavramlari-izlemek-M9in8WtDiqSe64T2ptGLdW">Kelime arama kutusuyla Türkçe kavramları izlemek</a><span class="meta">mobilizon.boc47.org | Mobilizon Notu</span><p class="res-note">mobilizon.boc47.org üzerindeki mobilizon notu, konu başlığını günlük örneklerle sade biçimde ele alır.</p></li><li><a class="res-title" href="https://mobilizon.infini.fr/p/Grekce-euangelion-kelimesi-neden-iyi-haber-anlami-tasir-FMJ6wgZtj7GqqZapUwqHfN">Grekçe euangelion kelimesi neden iyi haber anlamı taşır</a><span class="meta">mobilizon.infini.fr | Mobilizon Notu</span><p class="res-note">mobilizon.infini.fr üzerindeki mobilizon notu, konu başlığını günlük örneklerle sade biçimde ele alır.</p></li><li><a class="res-title" href="https://mobilizon.linux07.fr/p/Elcilerin-Isleri-kitabinda-erken-doenem-sehirleri-SXyXWmwgQgzy6SvrgpC83S">Elçilerin İşleri kitabında erken dönem şehirleri</a><span class="meta">mobilizon.linux07.fr | Mobilizon Notu</span><p class="res-note">mobilizon.linux07.fr üzerindeki mobilizon notu, konu başlığını günlük örneklerle sade biçimde ele alır.</p></li><li><a class="res-title" href="https://mobilizon.cdp89.fr/p/PDF-sekmesiyle-tablet-ve-telefonda-kesintisiz-okuma-c9BobJ7PxfMErEJsEvrYne">PDF sekmesiyle tablet ve telefonda kesintisiz okuma</a><span class="meta">mobilizon.cdp89.fr | Mobilizon Notu</span><p class="res-note">mobilizon.cdp89.fr üzerindeki mobilizon notu, konu başlığını günlük örneklerle sade biçimde ele alır.</p></li><li><a class="res-title" href="https://treffpunkt.ruhr/p/Matta-kitabinda-iyilik-ve-ictenlik-uezerine-boeluemler-5JeMCDvgepTBaBxhCSwrJy">Matta kitabında iyilik ve içtenlik üzerine bölümler</a><span class="meta">treffpunkt.ruhr | Mobilizon Notu</span><p class="res-note">treffpunkt.ruhr üzerindeki mobilizon notu, konu başlığını günlük örneklerle sade biçimde ele alır.</p></li><li><a class="res-title" href="https://treff.tech/p/Rehberler-boeluemue-okuma-aliskanligini-nasil-canli-tutar-6sRFwKkjsQjBMHhtMpZYod">Rehberler bölümü okuma alışkanlığını nasıl canlı tutar</a><span class="meta">treff.tech | Mobilizon Notu</span><p class="res-note">treff.tech üzerindeki mobilizon notu, konu başlığını günlük örneklerle sade biçimde ele alır.</p></li><li><a class="res-title" href="https://myqueerevents.de/p/Ueyelik-ve-parola-olmadan-kutsal-kitap-incelemesi-geFrYRzvu7KBdJohbYWygy">Üyelik ve parola olmadan kutsal kitap incelemesi</a><span class="meta">myqueerevents.de | Mobilizon Notu</span><p class="res-note">myqueerevents.de üzerindeki mobilizon notu, konu başlığını günlük örneklerle sade biçimde ele alır.</p></li><li><a class="res-title" href="https://rheinneckar.events/p/Yuhanna-birinci-boeluemde-yasam-ve-isik-vurgusu-8vqsDmwdXMjX42VKi3zumM">Yuhanna birinci bölümde yaşam ve ışık vurgusu</a><span class="meta">rheinneckar.events | Mobilizon Notu</span><p class="res-note">rheinneckar.events üzerindeki mobilizon notu, konu başlığını günlük örneklerle sade biçimde ele alır.</p></li></ul>
+    <h2>Arama Araçları ve Kısa Okuma Notları</h2>
+    <ul class="resource-list"><li><a class="res-title" href="https://mastodon.adst.org/@kadikoykilise/117727320288022463">İncil kelimesi nereden geliyor ve dört kitap ne anlatır</a><span class="meta">mastodon.adst.org | Mastodon Paylaşımı</span><p class="res-note">mastodon.adst.org üzerindeki mastodon paylaşımı, konu başlığını günlük örneklerle sade biçimde ele alır.</p></li><li><a class="res-title" href="https://mstdn.forfun.su/@kadikoykilise/117727320319383048">Sabah çayı eşliğinde on dakikalık Türkçe İncil okuma rutini</a><span class="meta">mstdn.forfun.su | Mastodon Paylaşımı</span><p class="res-note">mstdn.forfun.su üzerindeki mastodon paylaşımı, konu başlığını günlük örneklerle sade biçimde ele alır.</p></li><li><a class="res-title" href="https://muso.social/@kadikoykilise/117727320333990333">Matta, Markos, Luka ve Yuhanna arasındaki anlatım farkı nedir</a><span class="meta">muso.social | Mastodon Paylaşımı</span><p class="res-note">muso.social üzerindeki mastodon paylaşımı, konu başlığını günlük örneklerle sade biçimde ele alır.</p></li><li><a class="res-title" href="https://outdoorenthusiasts.space/@kadikoykilise/117727320431849807">Yeni Antlaşma içindeki 27 kitabın basit haritası</a><span class="meta">outdoorenthusiasts.space | Mastodon Paylaşımı</span><p class="res-note">outdoorenthusiasts.space üzerindeki mastodon paylaşımı, konu başlığını günlük örneklerle sade biçimde ele alır.</p></li><li><a class="res-title" href="https://social.starshipjennings.com/@kadikoykilise/117727320490819526">Konular ve Rehberler sekmesiyle merak ettiğin soruya odaklan</a><span class="meta">social.starshipjennings.com | Mastodon Paylaşımı</span><p class="res-note">social.starshipjennings.com üzerindeki mastodon paylaşımı, konu başlığını günlük örneklerle sade biçimde ele alır.</p></li><li><a class="res-title" href="https://mst.akari-network.jp/@kadikoykilise/117727320487173326">Reklamsız sayfada ayet ve kelime aramak</a><span class="meta">mst.akari-network.jp | Mastodon Paylaşımı</span><p class="res-note">mst.akari-network.jp üzerindeki mastodon paylaşımı, konu başlığını günlük örneklerle sade biçimde ele alır.</p></li><li><a class="res-title" href="https://topic-master.com/@kadikoykilise/117727320629163615">PDF formatında İncil indirip internetsiz okumak</a><span class="meta">topic-master.com | Mastodon Paylaşımı</span><p class="res-note">topic-master.com üzerindeki mastodon paylaşımı, konu başlığını günlük örneklerle sade biçimde ele alır.</p></li><li><a class="res-title" href="https://mast.shitpostbot.com/@kadikoykilise/117727320680608160">Üyeliksiz Türkçe İncil okumak için pratik başlangıç</a><span class="meta">mast.shitpostbot.com | Mastodon Paylaşımı</span><p class="res-note">mast.shitpostbot.com üzerindeki mastodon paylaşımı, konu başlığını günlük örneklerle sade biçimde ele alır.</p></li></ul>
+    <h2>Diğer Okuma Rehberleri</h2>
+    <ul><li>İlgili Blogger derlemesi: <a href="https://incil-oku.blogspot.com/2026/12/turkce-incil-cevirisinde-anlaslr-dil-ve.html">Türkçe İncil Çevirisinde Anlaşılır Dil ve Kelime Arama</a></li><li><a href="./baslangic-rehberi.html">İncil Okumaya Nereden Başlanır? Temel Rehber ve Kaynaklar</a></li><li><a href="./yeni-antlasma-okuma.html">Yeni Antlaşma Metinlerini Anlamak: Bölümler ve Okuma Notları</a></li><li><a href="./topluluk-ve-okuma-secgisi.html">Açık Topluluklarda İncil Okuma Paylaşımları ve Seçki</a></li></ul>
+  </article>
+</main>
+<footer><div class="wrap">
+  Ana kaynak: <a href="https://www.kadikoykilise.com/incil">https://www.kadikoykilise.com/incil</a> |
+  <a href="./">Arşiv Ana Sayfası</a> |
+  <a href="./sitemap.xml">Sitemap</a> |
+  <a href="./feed.xml">Atom Akışı</a>
+</div></footer>
+</body>
+</html>
